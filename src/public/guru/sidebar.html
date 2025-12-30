@@ -1,0 +1,35 @@
+<div class="h-screen flex bg-gray-50 fixed font-poppins">
+  <!-- Sidebar -->
+  <aside class="w-64 rounded-r-4xl bg-blue-600 text-white flex flex-col mt-16 relative">
+    
+    <!-- Header -->
+    <div class="p-6 flex items-center gap-3">
+      <div class="w-10 h-10 rounded-full bg-white text-blue-600 flex items-center justify-center font-bold absolute -mt-[70px] border-2 border-blue-500">
+        <img src="../../../assets/foto/Logo Spasi Bulat.png" alt="Logo Spasi">
+      </div>
+      <h1 class="text-2xl font-semibold ml-20 ">Spasi</h1>
+      <span class="text-blue-500 font-bold text-2xl absolute -mt-32 ml-12"><h1>HALLO GURU</h1></span>
+    </div>
+
+    <!-- Menu -->
+    <nav class="flex-1 pt-20 px-6">
+                <a href="index.php?page=dashboard" class="block py-3 px-3 hover:font-semibold text-center hover:bg-white hover:text-blue-600 rounded transition  mb-5 delay-20 duration-250 ease-in-out hover:-translate-y-1 hover:scale-105">
+                    Dashboard
+                </a>
+                
+                <a href="index.php?page=rekapabsensi" class="block py-3 px-3 hover:font-semibold text-center hover:bg-white hover:text-blue-600 rounded transition  mb-5 delay-20 duration-250 ease-in-out hover:-translate-y-1 hover:scale-105">
+                    Rekap Absensi
+                </a>
+            </nav>
+
+    <!-- Logout -->
+    <div class="p-6 text-right">
+      <a href="/projectspasi/logout.php"
+          onclick="return confirm('Yakin ingin logout?')"
+          class="inline-block text-[14px] font-semibold hover:bg-amber-50 px-8 py-2 rounded-2xl hover:text-blue-700">
+          Logout
+      </a>
+    </div>
+
+  </aside>
+</div>
